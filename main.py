@@ -39,6 +39,7 @@ def build_sss_table(min_msc: int = 5000, max_msc: int = 35000, step: int = 500):
         msc += step
     return rows
 
+
 SSS_TABLE_2025 = build_sss_table()
 
 
